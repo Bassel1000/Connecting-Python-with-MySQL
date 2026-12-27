@@ -1,7 +1,55 @@
-# Connecting-Python-with-MySQL
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
+  <img alt="PYTHON MYSQL BRIDGE — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+![Python](https://img.shields.io/badge/Python-DB%20Connector-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=python)
+![MySQL](https://img.shields.io/badge/MySQL-Relational%20DB-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=mysql)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bassel1000.github.io-0d1017?style=for-the-badge&labelColor=d4a843&logoColor=0d1017&logo=google-chrome)](https://bassel1000.github.io/)
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg" />
+  <img alt="Step-by-step guide and working scripts for connecting Python applications to MySQL databases with clean CRUD operations." src="./.github/assets/plaque-dark.svg" width="100%" />
+</picture>
+
+<p>
+  <a href="#overview"><b>I · Overview</b></a> ·
+  <a href="#first-step-install-mysql"><b>II · First</b></a> ·
+  <a href="#second-step-install-visu"><b>III · Second</b></a> ·
+  <a href="#third-step-make-database"><b>IV · Third</b></a> ·
+  <a href="#fourth-step-step-up-mysq"><b>V · Fourth</b></a>
+</p>
+
+</div>
+
+<br />
+
+<a id="overview"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-overview-light.svg" />
+  <img alt="I · Overview" src="./.github/assets/sec-overview-dark.svg" width="100%" />
+</picture>
+
 Here you will find all steps you need to do for connecting Python using Visual Studio Code with MySQL <br>
 
-## First Step: Install MySQL
+<br />
+
+<a id="first-step-install-mysql"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-first-step-install-mysql-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-first-step-install-mysql-light.svg" />
+  <img alt="II · First Step: Install MySQL" src="./.github/assets/sec-first-step-install-mysql-dark.svg" width="100%" />
+</picture>
+
 Download and Install MySQL using this link https://dev.mysql.com/downloads/mysql/ <br>
 after Installing it will open MySQL configurator <br>
 ![image](https://github.com/user-attachments/assets/7467978d-eb7e-48d4-bfb1-ee7cba790bcf)
@@ -9,7 +57,15 @@ press next then in account you have to input a password (**Don't forget this Pas
 then next again untill you are in apply configuration tab <br>
 In apply configuration tab press execute and when it finishes press next and now congratulation first step is completed <br>
 
-## Second Step: Install Visual Studio Code
+<br />
+
+<a id="second-step-install-visu"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-second-step-install-visu-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-second-step-install-visu-light.svg" />
+  <img alt="III · Second Step: Install Visual Studio Code" src="./.github/assets/sec-second-step-install-visu-dark.svg" width="100%" />
+</picture>
+
 You can simply download VS code from Microsoft Store (if you are on Windows) or using this link https://code.visualstudio.com/download <br>
 then download python also from Microsoft Store (if you are on Windows) or using this link https://www.python.org/downloads/  <br>
 after the download and install is complete open VS code and go to Extensions tab and download Python, Jupyter and MySQL extensions <br>
@@ -18,7 +74,15 @@ here is how they look like: <br>
 ![image](https://github.com/user-attachments/assets/8188ab4c-1fa8-4404-abb5-8ad923ed8cc8)
 ![image](https://github.com/user-attachments/assets/b320f78b-6a8e-47e9-a4e0-38966544755f)
 
-## Third Step: Make Database in MySQL
+<br />
+
+<a id="third-step-make-database"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-third-step-make-database-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-third-step-make-database-light.svg" />
+  <img alt="IV · Third Step: Make Database in MySQL" src="./.github/assets/sec-third-step-make-database-dark.svg" width="100%" />
+</picture>
+
 Open **MySQL Command Line Client** 
 ![image](https://github.com/user-attachments/assets/89ec64ef-4e7e-4a7a-acb5-16e74bf74b20)
 Enter password you made in the configurator <br>
@@ -26,7 +90,15 @@ then type these queries: <br>
 ` CREATE DATABASE Manage_Products ` <br>
 ` USE Manage_Products ` <br>
 
-## Fourth Step: Step up MySQL inside VS Code
+<br />
+
+<a id="fourth-step-step-up-mysq"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-fourth-step-step-up-mysq-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-fourth-step-step-up-mysq-light.svg" />
+  <img alt="V · Fourth Step: Step up MySQL inside VS Code" src="./.github/assets/sec-fourth-step-step-up-mysq-dark.svg" width="100%" />
+</picture>
+
 1-Open Database Explorer panel, then click the + button. <br>
 ![connection](https://github.com/user-attachments/assets/6798237d-2696-4487-96c3-2f25620d14f6)
 2-Select your database type, input connection config then click the connect button. <br>
@@ -147,8 +219,16 @@ df = pd.read_sql(query, conn)
 df.to_csv(f"choose_path/{table}.csv", index= False)  # remove choose_path and enter path where you want to save the new files, remove {table} and enter a name for your table
 ```
 
+<br />
 
+<div align="center">
 
+<a href="https://bassel1000.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg" />
+    <img alt="Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
 
-
-
+</div>
